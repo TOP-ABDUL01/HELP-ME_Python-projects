@@ -1,6 +1,6 @@
 ## **Rebuilding confidence through action**, not relearning everything from scratch.
 
-# 1. Variables & Basic Output
+## 1: Variables & Basic Output
 
 **Review**
 
