@@ -20,3 +20,5 @@ while user_guess != secret_number:
         print('Higher')
     else:
         print(f"You are correct!!! \nThe secret number is {secret_number}")
+
+print("Game Over.")
