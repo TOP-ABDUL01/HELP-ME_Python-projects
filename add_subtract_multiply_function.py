@@ -27,7 +27,7 @@ def multiply():
     result = user_input_1 * user_input_2
     return f"Result: {result}"
 
-print(addition())
-print(subtract())
-print(multiply())
-
+if __name__ == "__main__":
+    print(addition())
+    print(subtract())
+    print(multiply())
