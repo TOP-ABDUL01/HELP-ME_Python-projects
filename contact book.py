@@ -4,7 +4,7 @@
 # Display a contact
 # Display all contact.
 
-contact_lists = {'a':1, 'b':2}
+contact_lists = {}
 
 def add_contact():
     name = input("Name: ")
@@ -24,6 +24,8 @@ def display_all_contacts():
     for index, book in enumerate(contact_lists.items(),1):
         name, phone = book
         print(f'{index} Name: {name} \n  Phone Number: {phone}')
+    else:
+        print ('Contact list is empty.')
 
 def phone():
     user_input = None
