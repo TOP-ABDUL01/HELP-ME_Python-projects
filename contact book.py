@@ -34,17 +34,15 @@ def phone():
         user_input = input("\n1. Add new contact \n2. Display a certain contact \n3. Displat all contacts \n9. Exit \n---> Enter your option: ")
         if user_input == '1':
             add_contact()
-            input("Press enter to continue ")
         elif user_input == '2':
             display_contact()
-            input("Press enter to continue ")
         elif user_input == '3':
             display_all_contacts()
-            input("Press enter to continue ")
         elif user_input == '9':
             print("Roger out!")
         else:
             print('Error!')
             break
+        input("Press enter to continue ")
 
 phone()
